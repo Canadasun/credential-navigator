@@ -1,6 +1,6 @@
 # Backend API with local OCR (Tesseract): scanned documents are read inside this
 # container and never sent to an outside service.
-FROM python:3.12-slim
+FROM python:3.15-slim
 RUN apt-get update \
  && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng tesseract-ocr-fra \
  && rm -rf /var/lib/apt/lists/*
