@@ -3,7 +3,7 @@ uvicorn==0.55.0
 python-multipart==0.0.34
 pydantic==2.14.4
 psycopg[binary]==3.3.9
-pypdf==6.21.4
+pypdf==7.2.0
 httpx==0.29.0
 pypdfium2==4.30.0
 pytesseract==0.3.13
