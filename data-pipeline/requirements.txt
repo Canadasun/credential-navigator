@@ -1,4 +1,4 @@
 pydantic==2.14.4
-psycopg[binary]==3.3.9
-pypdf==7.2.0
+psycopg[binary]==3.3.11
+pypdf==7.4.2
 brotli==1.2.1
